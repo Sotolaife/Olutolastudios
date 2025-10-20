@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A looping video or image with a pink overlay, showing a creative at work.",
+      "imageUrl": "https://images.unsplash.com/photo-1709630998946-508b7f5a8642?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3JlYXRpdmUlMjBkZXNpZ258ZW58MHx8fHwxNzYxMDAzNTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative design"
+    },
+    {
+      "id": "founder",
+      "description": "Circular image of the founder, Olutola.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691737644-ef8be18256c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxMDAzNTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "founder portrait"
+    },
+    {
+      "id": "testimonial1",
+      "description": "Image of a happy student.",
+      "imageUrl": "https://images.unsplash.com/photo-1585237017125-24baf8d7406f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXBweSUyMHN0dWRlbnR8ZW58MHx8fHwxNzYwOTMwNTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy student"
+    },
+    {
+      "id": "testimonial2",
+      "description": "Image of a creative professional.",
+      "imageUrl": "https://images.unsplash.com/photo-1618202159171-dd691ecdcc66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjcmVhdGl2ZSUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3NjEwMDM1NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative professional"
+    },
+    {
+      "id": "testimonial3",
+      "description": "Image of a young Nigerian creative.",
+      "imageUrl": "https://images.unsplash.com/photo-1672675224932-00552a3ed77a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx5b3VuZyUyMG5pZ2VyaWFufGVufDB8fHx8MTc2MTAwMzU2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young nigerian"
+    },
+    {
+      "id": "testimonial4",
+      "description": "Image of a designer at their laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1752650733757-bcb151bc2045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXNpZ25lciUyMGxhcHRvcHxlbnwwfHx8fDE3NjEwMDM1NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "designer laptop"
+    },
+    {
+      "id": "vsl-thumbnail",
+      "description": "Thumbnail for the VSL video.",
+      "imageUrl": "https://images.unsplash.com/photo-1752652011501-e664fb317b62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWRlbyUyMHBsYXl8ZW58MHx8fHwxNzYwODg1MjA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video play"
+    }
+  ]
 }
